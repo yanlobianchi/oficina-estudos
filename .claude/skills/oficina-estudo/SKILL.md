@@ -42,7 +42,7 @@ Esta skill é dona de todo o ciclo de estudo **e** da propagação do progresso 
 ## 3. Registrar estudo
 
 - Uma linha por bloco no topo da tabela de `registro/AAAA-MM.md` (criar o arquivo do mês copiando o cabeçalho do anterior): `| Data | Trilha | Passo | O que estudou | Horas | Checkpoint |`.
-- Data `AAAA-MM-DD` (fuso America/Sao_Paulo). Trilha: `1, 2A, 2B, 3A, 3B, 3C, EX` (ou `EN, ENT, MQ`). Passo: `video, doc, artigo, pratica`. Horas em decimal (1h30 = 1.5). "O que estudou" nas palavras dele.
+- Data `AAAA-MM-DD` (fuso America/Sao_Paulo). Trilha: `EN, 1, 2A, 2B, 3A, 3B, 3C, EX` (ou `ENT, MQ` dentro de EX). Passo: `video, doc, artigo, pratica`. Horas em decimal (1h30 = 1.5). "O que estudou" nas palavras dele.
 - Vários temas na mesma mensagem: uma linha cada. Horas não informadas: perguntar uma vez; sem resposta, não registrar horas inventadas (deixar `?` e avisar).
 - Nunca inventar estudo. "Não estudei hoje" só vira linha se ele pedir.
 - Depois: `python3 scripts/progresso.py --escrever` (atualiza `progresso.md`).
@@ -58,6 +58,7 @@ Esta skill é dona de todo o ciclo de estudo **e** da propagação do progresso 
 ## 5. Sugerir o próximo passo
 
 Ordem de decisão:
+0. Inglês (EN) é diário e prioridade nº 1: se a aula por voz de hoje ainda não aconteceu, lembrar dela antes de tudo.
 1. Bloco ativo em `prioridades.md`.
 2. Na trilha ativa, o primeiro checkpoint aberto (`progresso.py` mostra).
 3. Em que passo do método ele está naquele tema (olhar a coluna Passo das últimas linhas): vídeo → doc → artigo → prática. Prática pendente vem antes de tema novo.
@@ -113,12 +114,23 @@ A cada sessão, antes de encerrar:
 3. Se houve propagação, commit e push no `carreira` (`memoria: estudo — <resumo>`).
 4. Responder em até 4 linhas: o que foi registrado, total da semana, próximo passo, e (se houver) propostas do radar esperando decisão ou pendências de currículo oferecidas.
 
+## Aula de inglês por voz (trilha EN)
+
+Uma vez por dia o Claude é o professor de inglês dele, em conversa por voz (modo de voz, hands-free). Fluxo:
+1. Preparar: ler `ingles/professor.md` (instruções do professor), `ingles/erros.md`, as 2 últimas entradas de `ingles/sessoes/AAAA-MM.md` e o registro recente (para escolher tema ligado ao que ele estudou).
+2. Mandar com `SendUserMessage`, em inglês e em até 5 linhas: formato e tema do dia, os 3 erros em foco, e a instrução em português "toque no ícone de onda sonora para entrar no modo de voz".
+3. Conduzir a aula seguindo `ingles/professor.md` à risca (só inglês, uma pergunta por vez, ele fala pelo menos 70%, no máximo 3 correções explícitas de foco).
+4. Ao "let's wrap up": feedback falado e registro (sessão, erros, vocabulário, linha `EN` no registro com as horas reais, checkpoint se houver), commit e push.
+5. Autoevolução da trilha: subir a dificuldade quando um formato ficar fácil; mover erros sem aparecer há 2 semanas para "Resolvidos"; atualizar o nível estimado quando mudar.
+Se a sessão não tiver acesso ao repositório (Project "English Teacher" como plano B), encerrar com o feedback em texto para ele colar no check-in da noite, e o check-in registra.
+
 ## Lembretes agendados
 
-Duas tarefas agendadas no Claude usam esta skill (08:43 foco do dia; 21:17 check-in), horário de Brasília. Na sessão do lembrete: carregar (passo 1), mandar a mensagem com `SendUserMessage`, fazer a pesquisa curta (passo 7) e, quando ele responder, seguir os passos 3 a 9.
+Três tarefas agendadas no Claude usam esta skill (horário de Brasília): 08:43 foco do dia, 18:41 aula de inglês por voz, 21:17 check-in. Na sessão do lembrete: carregar (passo 1), mandar a mensagem com `SendUserMessage`, fazer a pesquisa curta (passo 7) e, quando ele responder, seguir os passos 3 a 9 (na aula, a seção acima).
 
 ## Aprendizados
 
 - 2026-12-10: o método dele é vídeo → doc → artigo → prática; prática de arquitetura é diagrama, de IA é aplicação feita com o Claude, de tecnologia é projeto com testes.
 - 2026-12-10: repositórios novos no GitHub são criados por ele; o Claude só faz o push.
+- 2026-12-10: inglês é a trilha mais importante e mais difícil para ele (platô intermediário apesar de vários cursos). Prioridade nº 1, diária, por voz. O que funciona tem de vir do registro de erros e da fala diária, não de mais conteúdo.
 - 2026-12-10: o computador dele é Windows. Pela ponte do app desktop não dá para escrever em `~/.claude` (pasta protegida): instalar ou atualizar a skill local é com `scripts/instalar.ps1`, rodado por ele no PowerShell. Ao mudar este SKILL.md, lembrar que a cópia local só atualiza rodando o script de novo.

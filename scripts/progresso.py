@@ -23,15 +23,16 @@ REGISTRO = RAIZ / "registro"
 SAIDA = RAIZ / "progresso.md"
 
 NOMES = {
+    "EN": "Inglês",
     "1": "Arquitetura e distribuídos",
     "2A": "Agentes e harness",
     "2B": "Contexto para LLMs",
     "3A": "Cloud",
     "3B": "Kotlin e Go",
     "3C": "Bancos de dados",
-    "EX": "Extras (inglês, entrevistas)",
+    "EX": "Extras (entrevistas, lacunas)",
 }
-SUBCODIGOS = {"EN": "EX", "ENT": "EX", "MQ": "EX"}
+SUBCODIGOS = {"ENT": "EX", "MQ": "EX"}
 CP_RE = re.compile(r"^\s*- \[( |x|X)\] (CP-([0-9A-Z]+)-\d+)\s+(.*)$")
 
 

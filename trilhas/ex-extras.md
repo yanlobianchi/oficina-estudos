@@ -1,18 +1,13 @@
-# Trilha EX — Extras: inglês, entrevistas e lacunas pontuais
+# Trilha EX — Extras: entrevistas e lacunas pontuais
 
-> Código: `EX` (subcódigos no registro: `EN` inglês, `ENT` entrevista e system design, `MQ` mensageria) · Status: **ativa** (system design em inglês, 3x por semana)
-> Material de entrevista que já existe no `carreira`: `entrevistas/pratica-ingles.md`, `entrevistas/cdc-debezium.md`, `entrevistas/camunda-8.md`.
-
-## Inglês
-
-- Pitch de 2 min e apresentação de 3–5 min (roteiros no `carreira`).
-- Contar cada projeto em inglês em 3 tamanhos (30 s, 2 min, 5 min).
-- System design em voz alta, em inglês, gravando e revisando.
+> Código: `EX` (subcódigos no registro: `ENT` entrevista e system design, `MQ` mensageria) · Status: **ativa** (system design para entrevista)
+> Inglês saiu daqui em 2026-12-10 e virou a trilha própria [`EN`](en-ingles.md), a prioridade nº 1. O treino de entrevista em inglês acontece nas aulas por voz da trilha EN; aqui fica o conteúdo técnico da entrevista.
+> Material que já existe no `carreira`: `entrevistas/cdc-debezium.md`, `entrevistas/camunda-8.md`.
 
 ## Entrevista e system design
 
 - Formato: requisitos → estimativas → API → dados → arquitetura → gargalos → trade-offs.
-- Fonte: *System Design Interview* vol. 1 e 2; ByteByteGo; simulações com o Claude (ele responde, o Claude avalia e sugere versão melhor).
+- Fonte: *System Design Interview* vol. 1 e 2; ByteByteGo; simulações com o Claude (ele responde, o Claude avalia e sugere versão melhor). Os designs prontos viram assunto das aulas de inglês (formato "entrevista").
 
 ## Lacunas pontuais
 
@@ -25,9 +20,7 @@
 
 ## Checkpoints
 
-- [ ] CP-EX-01 Pitch de 2 min em inglês gravado e revisado
-- [ ] CP-EX-02 Cinco system designs em inglês gravados
-- [ ] CP-EX-03 Três projetos contados em inglês (30 s, 2 min, 5 min)
-- [ ] CP-EX-04 RabbitMQ: exemplo com DLX e testes, comparado com Kafka
-- [ ] CP-EX-05 Camunda 8: `camunda-glosa-lab` publicado
-- [ ] CP-EX-06 Simulação de entrevista técnica completa em inglês
+- [ ] CP-EX-01 Cinco system designs completos (diagrama + pontos de fala) prontos para entrevista
+- [ ] CP-EX-02 RabbitMQ: exemplo com DLX e testes, comparado com Kafka
+- [ ] CP-EX-03 Camunda 8: `camunda-glosa-lab` publicado
+- [ ] CP-EX-04 Pipeline do lab no GitLab CI com quality gate (SonarQube)
