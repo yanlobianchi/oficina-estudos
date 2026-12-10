@@ -31,7 +31,7 @@ Os termos formam uma pilha: o agente é um modelo chamando ferramentas em loop; 
 
 | Passo | Recurso |
 | --- | --- |
-| Vídeos | Canal da Anthropic; cursos curtos da DeepLearning.AI (agentes, LangGraph, Deep Agents); IBM Technology (loop engineering) |
+| Vídeos | Canal da Anthropic; cursos curtos da DeepLearning.AI (agentes, LangGraph, Deep Agents); IBM Technology (loop engineering); [Curso Completo de LangChain para Iniciantes](https://www.youtube.com/playlist?list=PLZibr6lRx3W9KD-hTt2LyQOSLgsj5xWT1) (Gustavo Sacchi, 20 vídeos, em português; indicado pelo Yan, novo 2026-12-10) |
 | Documentação | Claude Code; Claude Agent SDK; especificação do MCP; LangGraph |
 | Artigos | Fowler, Addy Osmani e LangChain (links acima); blog de engenharia da Anthropic |
 

@@ -4,6 +4,7 @@
 
 ## 2026-12-10
 
+- `trilha` 2A: playlist "Curso Completo de LangChain para Iniciantes" (Gustavo Sacchi, YouTube) nas Recomendações de vídeo (pedido do Yan).
 - `trilha` EN: professor bilíngue (pedido do Yan): perguntas em português são respondidas em português, com a forma em inglês em seguida, e a aula volta ao inglês.
 - `trilha` Nova trilha **EN — Inglês**, prioridade nº 1 (pedido do Yan): aula diária de conversação por voz com o Claude como professor (`ingles/professor.md`), registro de erros recorrentes, vocabulário em chunks, rotina de input e escrita, 11 checkpoints. Base: guia da TechTudo e ajuda oficial do modo de voz. Inglês saiu da trilha EX.
 - `prioridade` Inglês no topo e fora do limite de trilhas ativas; AWS segue como prioridade técnica.
