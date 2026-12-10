@@ -1,4 +1,4 @@
-# Oficina de estudo — Yan Lo Bianco
+# Oficina de estudos — Yan Lo Bianco
 
 Guia de estudos vivo: trilhas, recomendações, checkpoints, registro diário e projetos de estudo. Funciona em qualquer lugar onde haja um agente com acesso ao repositório (Claude Code no computador, sessão na nuvem, tarefas agendadas) e também lido direto no GitHub.
 

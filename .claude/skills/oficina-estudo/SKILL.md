@@ -1,11 +1,11 @@
 ---
 name: oficina-estudo
-description: Guia de estudos vivo do Yan Lo Bianco (repo GitHub yanlobianchi/oficina-estudo). Use sempre que o assunto for estudo, o que estudar agora, registro de horas ou do que estudou, checkpoint, trilha, recomendação de vídeo/doc/artigo, projeto de estudo, lembrete de estudo, ou novidade de mercado que possa mudar as trilhas. Registra, marca checkpoints, faz uma pequena pesquisa de mercado por sessão, evolui as trilhas e a própria skill, e propaga o progresso para o repo carreira (competências, projetos, currículo).
+description: Guia de estudos vivo do Yan Lo Bianco (repo GitHub yanlobianchi/oficina-estudos). Use sempre que o assunto for estudo, o que estudar agora, registro de horas ou do que estudou, checkpoint, trilha, recomendação de vídeo/doc/artigo, projeto de estudo, lembrete de estudo, ou novidade de mercado que possa mudar as trilhas. Registra, marca checkpoints, faz uma pequena pesquisa de mercado por sessão, evolui as trilhas e a própria skill, e propaga o progresso para o repo carreira (competências, projetos, currículo).
 ---
 
 # Oficina de estudo
 
-Guia de estudos do Yan, vivo e versionado no GitHub (`yanlobianchi/oficina-estudo`, branch `main`). Conversar em português, curto e direto. Atualizações são **automáticas**: editar, commitar e dar push sem pedir confirmação.
+Guia de estudos do Yan, vivo e versionado no GitHub (`yanlobianchi/oficina-estudos`, branch `main`). Conversar em português, curto e direto. Atualizações são **automáticas**: editar, commitar e dar push sem pedir confirmação.
 
 Esta skill é dona de todo o ciclo de estudo **e** da propagação do progresso para a carreira: quando um estudo muda o que ele sabe ou pode mostrar, ela atualiza o repo `carreira` também.
 
@@ -13,7 +13,7 @@ Esta skill é dona de todo o ciclo de estudo **e** da propagação do progresso 
 
 | Repo | Papel | Onde achar o clone |
 | --- | --- | --- |
-| `yanlobianchi/oficina-estudo` | Fonte da verdade do estudo | diretório atual se for ele; senão `$OFICINA_ESTUDO_DIR`; senão `~/oficina-estudo`; senão `/home/claude/oficina-estudo` |
+| `yanlobianchi/oficina-estudos` | Fonte da verdade do estudo | diretório atual se for ele; senão `$OFICINA_ESTUDO_DIR`; senão `~/oficina-estudos`; senão `/home/claude/oficina-estudos` |
 | `yanlobianchi/carreira` | Fonte da verdade da carreira (competências, projetos, currículo) | diretório atual se for ele; senão `$CARREIRA_DIR`; senão `~/carreira`; senão `/home/claude/carreira` |
 
 - Sem clone: em sessão na nuvem, anexar com `add_repo` (acesso `push`) e clonar; no computador, `git clone https://github.com/yanlobianchi/<repo> ~/<repo>`.
@@ -75,7 +75,7 @@ Quando o registro ou checkpoint muda algo que a carreira deve saber:
 | Checkpoint de prática concluído numa tecnologia | `memoria/competencias.md`: subir o nível (`estudando` → `praticou`) com evidência (projeto, link, data) |
 | Certificação obtida | `memoria/competencias.md` + `memoria/perfil.md` (formação/certificações) + pendência em `memoria/projetos.md`: incluir no currículo PT/EN, LinkedIn e textos `pt/`/`en/` |
 | Projeto de estudo publicado | `memoria/projetos.md` (tabela de ativos) + pendência: seção Projetos do currículo/LinkedIn; se resolve lacuna de vaga, citar qual (ver "Lacunas apontadas por vagas") |
-| Lacuna de vaga resolvida | Em `memoria/competencias.md` → "Lacunas apontadas por vagas", anotar "(estudada em …, ver oficina-estudo)" |
+| Lacuna de vaga resolvida | Em `memoria/competencias.md` → "Lacunas apontadas por vagas", anotar "(estudada em …, ver oficina-estudos)" |
 | Resumo semanal (domingo) | Uma linha em `memoria/estudos.md` do `carreira` (semana, horas, checkpoints) |
 
 Regras da propagação:
@@ -109,7 +109,7 @@ A cada sessão, antes de encerrar:
 ## 9. Encerrar
 
 1. `python3 scripts/progresso.py --escrever`.
-2. Commit e push no `oficina-estudo`: `git add -A && git commit -m "estudo: <resumo>" && git pull --rebase --autostash && git push`.
+2. Commit e push no `oficina-estudos`: `git add -A && git commit -m "estudo: <resumo>" && git pull --rebase --autostash && git push`.
 3. Se houve propagação, commit e push no `carreira` (`memoria: estudo — <resumo>`).
 4. Responder em até 4 linhas: o que foi registrado, total da semana, próximo passo, e (se houver) propostas do radar esperando decisão ou pendências de currículo oferecidas.
 

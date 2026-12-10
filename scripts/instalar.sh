@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Instala a skill oficina-estudo em ~/.claude/skills para usar em qualquer projeto.
-# A skill clona ou atualiza este repositório quando precisa (padrão: ~/oficina-estudo).
+# A skill clona ou atualiza este repositório quando precisa (padrão: ~/oficina-estudos).
 set -euo pipefail
 ORIGEM="$(cd "$(dirname "$0")/.." && pwd)/.claude/skills/oficina-estudo"
 DESTINO="${HOME}/.claude/skills/oficina-estudo"
