@@ -121,3 +121,4 @@ Duas tarefas agendadas no Claude usam esta skill (08:43 foco do dia; 21:17 check
 
 - 2026-12-10: o método dele é vídeo → doc → artigo → prática; prática de arquitetura é diagrama, de IA é aplicação feita com o Claude, de tecnologia é projeto com testes.
 - 2026-12-10: repositórios novos no GitHub são criados por ele; o Claude só faz o push.
+- 2026-12-10: o computador dele é Windows. Pela ponte do app desktop não dá para escrever em `~/.claude` (pasta protegida): instalar ou atualizar a skill local é com `scripts/instalar.ps1`, rodado por ele no PowerShell. Ao mudar este SKILL.md, lembrar que a cópia local só atualiza rodando o script de novo.

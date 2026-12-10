@@ -33,7 +33,7 @@ A skill [`oficina-estudo`](.claude/skills/oficina-estudo/SKILL.md) conduz cada s
 ## Como usar
 
 - **Com o Claude (Claude Code ou sessão na nuvem):** abra o repositório e diga, por exemplo, "estudei 1h30 de SQS e SNS hoje" ou "o que estudo agora?". A skill `oficina-estudo` carrega sozinha a partir de `.claude/skills/`.
-- **Em outro projeto ou computador:** rode `scripts/instalar.sh` para copiar a skill para `~/.claude/skills/`. Ela clona ou atualiza este repositório quando precisa.
+- **Em outro projeto ou computador:** instale a skill em `~/.claude/skills/`. Windows (PowerShell): `git clone https://github.com/yanlobianchi/oficina-estudos "$HOME\oficina-estudos"; & "$HOME\oficina-estudos\scripts\instalar.ps1"`. Linux/macOS: `scripts/instalar.sh`. A skill clona ou atualiza este repositório quando precisa.
 - **Lembretes diários:** duas tarefas agendadas no Claude (08:43 e 21:17, horário de Brasília) usam esta skill. Responda na conversa do lembrete.
 - **Sem agente:** edite os arquivos à mão; o formato está descrito no topo de cada um.
 
