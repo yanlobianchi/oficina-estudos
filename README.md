@@ -1,0 +1,42 @@
+# Oficina de estudo — Yan Lo Bianco
+
+Guia de estudos vivo: trilhas, recomendações, checkpoints, registro diário e projetos de estudo. Funciona em qualquer lugar onde haja um agente com acesso ao repositório (Claude Code no computador, sessão na nuvem, tarefas agendadas) e também lido direto no GitHub.
+
+A skill [`oficina-estudo`](.claude/skills/oficina-estudo/SKILL.md) conduz cada sessão: registra o que foi estudado, marca checkpoints, sugere o próximo passo, faz uma pequena pesquisa de mercado e evolui as trilhas e a própria skill.
+
+## Mapa do repositório
+
+| Caminho | O que tem |
+| --- | --- |
+| [`prioridades.md`](prioridades.md) | O que estudar agora e por quê (lacunas das vagas, ordem da recolocação) |
+| [`metodo.md`](metodo.md) | Como eu estudo: vídeos → documentação → artigos → prática |
+| [`trilhas/`](trilhas/) | Uma trilha por arquivo: etapas, recomendações, projeto e checkpoints |
+| [`progresso.md`](progresso.md) | Painel: checkpoints feitos, horas por trilha, trilhas ativas |
+| [`registro/`](registro/) | Registro diário por mês (`AAAA-MM.md`) |
+| [`projetos/`](projetos/) | Projetos de estudo: lista, status e especificação de cada um |
+| [`mercado/radar.md`](mercado/radar.md) | Pesquisa de mercado feita a cada sessão e o que virou mudança |
+| [`CHANGELOG.md`](CHANGELOG.md) | Como o guia e a skill evoluíram |
+| [`scripts/progresso.py`](scripts/progresso.py) | Soma horas e checkpoints (`python3 scripts/progresso.py`) |
+
+## Trilhas
+
+| Código | Trilha | Arquivo |
+| --- | --- | --- |
+| 1 | Arquitetura e sistemas distribuídos | [`trilhas/1-arquitetura.md`](trilhas/1-arquitetura.md) |
+| 2A | Desenvolvimento com IA e agentes (harness, loop engineering) | [`trilhas/2a-agentes.md`](trilhas/2a-agentes.md) |
+| 2B | Contexto para LLMs (RAG, vetores, grafos, MCP) | [`trilhas/2b-contexto-llm.md`](trilhas/2b-contexto-llm.md) |
+| 3A | Cloud: AWS primeiro, depois GCP e Azure | [`trilhas/3a-cloud.md`](trilhas/3a-cloud.md) |
+| 3B | Linguagens: Kotlin e Go | [`trilhas/3b-linguagens.md`](trilhas/3b-linguagens.md) |
+| 3C | Bancos de dados | [`trilhas/3c-bancos.md`](trilhas/3c-bancos.md) |
+| EX | Extras: inglês, entrevistas, RabbitMQ | [`trilhas/ex-extras.md`](trilhas/ex-extras.md) |
+
+## Como usar
+
+- **Com o Claude (Claude Code ou sessão na nuvem):** abra o repositório e diga, por exemplo, "estudei 1h30 de SQS e SNS hoje" ou "o que estudo agora?". A skill `oficina-estudo` carrega sozinha a partir de `.claude/skills/`.
+- **Em outro projeto ou computador:** rode `scripts/instalar.sh` para copiar a skill para `~/.claude/skills/`. Ela clona ou atualiza este repositório quando precisa.
+- **Lembretes diários:** duas tarefas agendadas no Claude (08:43 e 21:17, horário de Brasília) usam esta skill. Responda na conversa do lembrete.
+- **Sem agente:** edite os arquivos à mão; o formato está descrito no topo de cada um.
+
+Plano original também publicado como doc: [Trilhas de estudo — Yan Lo Bianco](https://claude.ai/artifact/9f65NcanTqxuyM5fTcnEHs) (retrato de 2026-12-10; a fonte da verdade é este repositório).
+
+Relação com o repositório `carreira`: lá ficam currículo, vagas e o mapa de competências. Quando um checkpoint muda o nível de uma competência (de "estudo" para "praticou"), a skill atualiza `carreira/memoria/competencias.md` também.
