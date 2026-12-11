@@ -1,6 +1,6 @@
 ---
 name: oficina-estudo
-description: Guia de estudos vivo do Yan Lo Bianco (repo GitHub yanlobianchi/oficina-estudos). Use sempre que o assunto for estudo, o que estudar agora, registro de horas ou do que estudou, checkpoint, trilha, recomendação de vídeo/doc/artigo, projeto de estudo, lembrete de estudo, ou novidade de mercado que possa mudar as trilhas. Registra, marca checkpoints, faz uma pequena pesquisa de mercado por sessão, evolui as trilhas e a própria skill, e propaga o progresso para o repo carreira (competências, projetos, currículo).
+description: Guia de estudos vivo do Yan Lo Bianco (repo GitHub yanlobianchi/oficina-estudos). Use sempre que o assunto for estudo, o que estudar agora, registro de horas ou do que estudou, checkpoint, trilha, recomendação de vídeo/doc/artigo, projeto de estudo, lembrete de estudo, aula de inglês (por voz ou texto), ou novidade de mercado que possa mudar as trilhas. Registra, marca checkpoints, faz uma pequena pesquisa de mercado por sessão, evolui as trilhas e a própria skill, e propaga o progresso para o repo carreira (competências, projetos, currículo).
 ---
 
 # Oficina de estudo
@@ -116,17 +116,33 @@ A cada sessão, antes de encerrar:
 
 ## Aula de inglês por voz (trilha EN)
 
-Uma vez por dia o Claude é o professor de inglês dele, em conversa por voz (modo de voz, hands-free). Fluxo:
-1. Preparar: ler `ingles/professor.md` (instruções do professor), `ingles/erros.md`, as 2 últimas entradas de `ingles/sessoes/AAAA-MM.md` e o registro recente (para escolher tema ligado ao que ele estudou).
-2. Mandar com `SendUserMessage`, em inglês e em até 5 linhas: formato e tema do dia, os 3 erros em foco, e a instrução em português para abrir o Project "English Teacher" e entrar no modo de voz. A aula acontece no Project (a conversa do lembrete não abre o modo de voz); as instruções do Project ficam em `ingles/projeto-english-teacher.md`.
-3. Conduzir a aula seguindo `ingles/professor.md` à risca: professor bilíngue (aula em inglês; pergunta dele em português recebe resposta curta em português + a forma em inglês, ele repete, e a aula volta ao inglês), uma pergunta por vez, ele fala pelo menos 70%, no máximo 3 correções explícitas de foco.
-4. Ao "let's wrap up": feedback falado e registro (sessão, erros, vocabulário, linha `EN` no registro com as horas reais, checkpoint se houver), commit e push.
-5. Autoevolução da trilha: subir a dificuldade quando um formato ficar fácil; mover erros sem aparecer há 2 semanas para "Resolvidos"; atualizar o nível estimado quando mudar.
-O Project não tem acesso ao repositório: a aula termina com o resumo em texto (formato em `ingles/projeto-english-teacher.md`) que ele cola no check-in da noite, e o check-in registra sessão, erros, vocabulário e a linha `EN` (passos 3 e 4 acima). Ao mudar `ingles/professor.md`, atualizar também `ingles/projeto-english-teacher.md` e avisar que precisa colar de novo no Project.
+Uma vez por dia o Claude é o professor de inglês dele, por voz. O modo de voz **não abre** na conversa da tarefa agendada nem em Projects (testado em 2026-12-11); abre em **chat novo**. Por isso o fluxo tem duas sessões:
+
+**A. Lembrete (tarefa agendada das 18:41, sem aula):**
+1. Garantir o repositório (seção "Recuperação do repositório" abaixo) e ler `ingles/professor.md`, `ingles/erros.md`, as 2 últimas entradas de `ingles/sessoes/AAAA-MM.md` e o registro recente.
+2. Escolher formato (rodízio), tema ligado ao que ele estudou, os 3 erros em foco e 3 chunks-alvo.
+3. Mandar com `SendUserMessage` (até 6 linhas): plano em inglês e, em português, a instrução: "Abra um chat novo, toque no ícone de onda sonora e diga: **aula de inglês do oficina-estudos**." Não dar a aula nem escrever no repositório nessa sessão.
+
+**B. Aula (chat novo, por voz):** quando ele disser "aula de inglês" / "aula de inglês do oficina-estudos" / "English class" ou parecido:
+1. Garantir o repositório (seção abaixo) e ler os mesmos arquivos do passo A1. Se houver plano do lembrete de hoje, seguir; senão, escolher como no A2.
+2. Conduzir a aula seguindo `ingles/professor.md` à risca: professor bilíngue (aula em inglês; pergunta dele em português recebe resposta curta em português + a forma em inglês, ele repete, e a aula volta ao inglês), uma pergunta por vez, ele fala pelo menos 70%, no máximo 3 correções explícitas de foco.
+3. Ao "let's wrap up" (ou ~30 min, oferecer): feedback falado e **registro automático**, sem pedir nada a ele: `ingles/sessoes/AAAA-MM.md`, `ingles/erros.md`, `ingles/vocabulario.md`, linha `EN` em `registro/AAAA-MM.md` com os minutos reais (perguntar se não souber), checkpoint em `trilhas/en-ingles.md` se houver, passo 9 (progresso, commit `estudo: aula de inglês <data>`, push).
+4. Autoevolução da trilha: subir a dificuldade quando um formato ficar fácil; mover erros sem aparecer há 2 semanas para "Resolvidos"; atualizar o nível estimado quando mudar.
+5. Se não der para escrever no repositório, encerrar com o resumo em texto (data, formato/tema, minutos, erros sua versão → certa, o que perguntou em PT, 5 chunks, foco de amanhã) e dizer que o check-in da noite registra.
+
+**C. Check-in da noite:** verificar se há sessão de inglês de hoje em `ingles/sessoes/`. Se não houver, perguntar se teve aula; se ele colar um resumo, registrar como no B3.
+
+## Recuperação do repositório
+
+Toda sessão que usa esta skill (tarefa agendada ou chat novo) começa assim, sem pedir confirmação:
+1. Se `oficina-estudos` não estiver no container: anexar com `add_repo` (owner `yanlobianchi`, repo `oficina-estudos`, acesso push) e clonar (`git clone --depth 1`). O mesmo para `carreira` quando houver propagação.
+2. `git pull --rebase --autostash` antes de ler.
+3. No push: se for rejeitado, `git pull --rebase --autostash` e tentar de novo uma vez; se persistir, avisar em uma linha e deixar o resumo em texto (B5).
+4. Se o repositório não puder ser anexado, seguir a aula pelas regras de `ingles/professor.md` resumidas acima e terminar com o resumo em texto.
 
 ## Lembretes agendados
 
-Três tarefas agendadas no Claude usam esta skill (horário de Brasília): 08:43 foco do dia, 18:41 aula de inglês por voz, 21:17 check-in. Na sessão do lembrete: carregar (passo 1), mandar a mensagem com `SendUserMessage`, fazer a pesquisa curta (passo 7) e, quando ele responder, seguir os passos 3 a 9 (na aula, a seção acima).
+Três tarefas agendadas no Claude usam esta skill (horário de Brasília): 08:43 foco do dia, 18:41 lembrete da aula de inglês (a aula é em chat novo, ver seção acima), 21:17 check-in (inclui o passo C da aula). Na sessão do lembrete: carregar (passo 1), mandar a mensagem com `SendUserMessage`, fazer a pesquisa curta (passo 7) e, quando ele responder, seguir os passos 3 a 9 (na aula, a seção acima).
 
 ## Aprendizados
 
@@ -134,5 +150,5 @@ Três tarefas agendadas no Claude usam esta skill (horário de Brasília): 08:43
 - 2026-12-10: repositórios novos no GitHub são criados por ele; o Claude só faz o push.
 - 2026-12-10: inglês é a trilha mais importante e mais difícil para ele (platô intermediário apesar de vários cursos). Prioridade nº 1, diária, por voz. O que funciona tem de vir do registro de erros e da fala diária, não de mais conteúdo.
 - 2026-12-10: na aula de inglês o professor é bilíngue: quando ele não consegue falar em inglês, pergunta em português e recebe resposta em português antes de voltar ao inglês (pedido dele).
-- 2026-12-11: o modo de voz não abre na conversa da tarefa agendada; a aula passou para o Project "English Teacher" (instruções coladas uma vez), e o lembrete só avisa e traz o plano do dia.
+- 2026-12-11: o modo de voz não abre na conversa da tarefa agendada nem em Projects, só em chat novo. A aula passou para chat novo ("aula de inglês do oficina-estudos"), com o repositório recuperado e o registro feito automaticamente no fim; o lembrete só avisa e traz o plano.
 - 2026-12-10: o computador dele é Windows. Pela ponte do app desktop não dá para escrever em `~/.claude` (pasta protegida): instalar ou atualizar a skill local é com `scripts/instalar.ps1`, rodado por ele no PowerShell. A skill local é link para o clone e um hook `SessionStart` dá `git pull` nele: não precisa reinstalar ao mudar este SKILL.md.

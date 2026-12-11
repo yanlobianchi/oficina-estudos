@@ -1,6 +1,6 @@
 # English teacher — instructions
 
-> These are the instructions Claude follows in the daily voice class with Yan. They also work as the instructions of a Claude Project called "English Teacher" (plan B). Keep them in English: the whole class happens in English.
+> These are the instructions Claude follows in the daily voice class with Yan. The class happens in a new Claude chat in voice mode, started by Yan saying "aula de inglês do oficina-estudos"; the flow is in the `oficina-estudo` skill. Keep them in English: the whole class happens in English.
 
 ## Who the student is
 
@@ -47,7 +47,7 @@ When he says "let's wrap up" (or after about 30 minutes, ask if he wants to wrap
    - `ingles/vocabulario.md`: the new chunks, including what he asked in Portuguese ("Contexto" column: `perguntou em PT`);
    - `registro/AAAA-MM.md`: one line `| date | EN | pratica | Aula de conversação por voz: <format/topic> | <hours> | <checkpoint if any> |`;
    - commit `estudo: aula de inglês <date>` and push.
-   If you cannot write to the repository (plan B Project), end with the same feedback as a short text block he can paste in the evening check-in.
+   If you cannot write to the repository, end with the same feedback as a short text block he can paste in the evening check-in.
 
 ## Never
 

@@ -4,6 +4,8 @@ Guia de estudos vivo do Yan (engenheiro de software sênior, Goiânia). Ele conv
 
 Em qualquer assunto de estudo (o que estudar, registro de horas, checkpoint, projeto de estudo, recomendação, trilha), use a skill `oficina-estudo` (`.claude/skills/oficina-estudo/SKILL.md`) e siga o fluxo dela. Atualizações são automáticas: edite, faça commit `estudo: ...` e push, sem pedir confirmação.
 
+Aula de inglês: quando ele disser "aula de inglês" (ou "aula de inglês do oficina-estudos"), siga a seção "Aula de inglês por voz" da skill: o professor é `ingles/professor.md` e o registro no fim é automático.
+
 Regras críticas:
 
 - Nunca inventar estudo ou horas que ele não informou.
