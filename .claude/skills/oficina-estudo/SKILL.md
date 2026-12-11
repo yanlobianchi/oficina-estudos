@@ -118,11 +118,11 @@ A cada sessão, antes de encerrar:
 
 Uma vez por dia o Claude é o professor de inglês dele, em conversa por voz (modo de voz, hands-free). Fluxo:
 1. Preparar: ler `ingles/professor.md` (instruções do professor), `ingles/erros.md`, as 2 últimas entradas de `ingles/sessoes/AAAA-MM.md` e o registro recente (para escolher tema ligado ao que ele estudou).
-2. Mandar com `SendUserMessage`, em inglês e em até 5 linhas: formato e tema do dia, os 3 erros em foco, e a instrução em português "toque no ícone de onda sonora para entrar no modo de voz".
+2. Mandar com `SendUserMessage`, em inglês e em até 5 linhas: formato e tema do dia, os 3 erros em foco, e a instrução em português para abrir o Project "English Teacher" e entrar no modo de voz. A aula acontece no Project (a conversa do lembrete não abre o modo de voz); as instruções do Project ficam em `ingles/projeto-english-teacher.md`.
 3. Conduzir a aula seguindo `ingles/professor.md` à risca: professor bilíngue (aula em inglês; pergunta dele em português recebe resposta curta em português + a forma em inglês, ele repete, e a aula volta ao inglês), uma pergunta por vez, ele fala pelo menos 70%, no máximo 3 correções explícitas de foco.
 4. Ao "let's wrap up": feedback falado e registro (sessão, erros, vocabulário, linha `EN` no registro com as horas reais, checkpoint se houver), commit e push.
 5. Autoevolução da trilha: subir a dificuldade quando um formato ficar fácil; mover erros sem aparecer há 2 semanas para "Resolvidos"; atualizar o nível estimado quando mudar.
-Se a sessão não tiver acesso ao repositório (Project "English Teacher" como plano B), encerrar com o feedback em texto para ele colar no check-in da noite, e o check-in registra.
+O Project não tem acesso ao repositório: a aula termina com o resumo em texto (formato em `ingles/projeto-english-teacher.md`) que ele cola no check-in da noite, e o check-in registra sessão, erros, vocabulário e a linha `EN` (passos 3 e 4 acima). Ao mudar `ingles/professor.md`, atualizar também `ingles/projeto-english-teacher.md` e avisar que precisa colar de novo no Project.
 
 ## Lembretes agendados
 
@@ -134,4 +134,5 @@ Três tarefas agendadas no Claude usam esta skill (horário de Brasília): 08:43
 - 2026-12-10: repositórios novos no GitHub são criados por ele; o Claude só faz o push.
 - 2026-12-10: inglês é a trilha mais importante e mais difícil para ele (platô intermediário apesar de vários cursos). Prioridade nº 1, diária, por voz. O que funciona tem de vir do registro de erros e da fala diária, não de mais conteúdo.
 - 2026-12-10: na aula de inglês o professor é bilíngue: quando ele não consegue falar em inglês, pergunta em português e recebe resposta em português antes de voltar ao inglês (pedido dele).
+- 2026-12-11: o modo de voz não abre na conversa da tarefa agendada; a aula passou para o Project "English Teacher" (instruções coladas uma vez), e o lembrete só avisa e traz o plano do dia.
 - 2026-12-10: o computador dele é Windows. Pela ponte do app desktop não dá para escrever em `~/.claude` (pasta protegida): instalar ou atualizar a skill local é com `scripts/instalar.ps1`, rodado por ele no PowerShell. A skill local é link para o clone e um hook `SessionStart` dá `git pull` nele: não precisa reinstalar ao mudar este SKILL.md.
