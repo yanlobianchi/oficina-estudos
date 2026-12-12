@@ -4,6 +4,18 @@
 > Decisão: **aplicado** (mudança pequena feita direto, marcada "(novo AAAA-MM-DD)" na trilha) · **proposto** (mudança estrutural: espera o Yan) · **observar** · **descartado**.
 > Mais recente no topo.
 
+## 2026-12-11 · check-in da noite
+
+Buscas: Kotlin 2.3 e Spring Boot 4 com Kotlin (3B); versão atual do pgvector (3C/2B).
+
+| Sinal | Fonte | Impacto | Decisão |
+| --- | --- | --- | --- |
+| Spring Boot 4.1 (10/06/2026) sobe o baseline de Kotlin para 2.3 (suporte a Java 25); Java continua JDK 17. Spring Boot 4 trouxe null safety via JSpecify traduzida para nulabilidade do Kotlin, módulo `spring-boot-kotlinx-serialization-json`, `BeanRegistrarDsl` e propagação de contexto em coroutines | [Spring blog](https://spring.io/blog/2025/12/18/next-level-kotlin-support-in-spring-boot-4/), [InfoQ](https://www.infoq.com/news/2026/06/spring-boot-4-1/) | 3B etapa 3 e CP-3B-03: projeto Kotlin já nasce em Spring Boot 4.1 + Kotlin 2.3 | aplicado |
+| Kotlin 2.3.0 (dez/2025): checker de valor de retorno não usado, backing fields explícitos, Java 25 | [JetBrains](https://blog.jetbrains.com/kotlin/2025/12/kotlin-2-3-0-released/) | 3B: versão de referência para os estudos | aplicado (junto com o sinal acima) |
+| pgvector segue na linha 0.8.x (última listada pela EDB: 0.8.7, 02/10/2026); não há 0.9 | [EDB release notes](https://www.enterprisedb.com/docs/pg_extensions/pgvector/rel_notes/) | 2B: nada muda; usar a 0.8.x mais recente no `toolkit-rag` | observar |
+
+Próxima sessão: Go 1.26 e vagas Go no Brasil (3B); Terraform e certificação SAA-C03 (3A); checar lacunas das vagas de 11/12 (Azure/AKS da Lyncas, DB2/Cucumber da Spread).
+
 ## 2026-12-10 · sessão de criação do repositório
 
 Buscas: re:Invent 2026 (3A, 2A); Spring AI 2.0 e MCP (2B); requisitos e salários de back-end sênior no Brasil (prioridades).

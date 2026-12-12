@@ -9,7 +9,7 @@ Kotlin primeiro: ponte mais curta a partir do Java e comum em back-end JVM no Br
 
 1. Linguagem: null safety, data e sealed classes, extension functions, funções de escopo, coleções e sequences. Kotlin Koans, docs oficiais, *Kotlin in Action* (2ª ed.).
 2. Coroutines e Flow; comparar com Virtual Threads do Java 21+ (pergunta comum em entrevista).
-3. Back-end: Spring Boot com Kotlin e Ktor; testes com JUnit 5, Kotest e MockK.
+3. Back-end: Spring Boot com Kotlin e Ktor; testes com JUnit 5, Kotest e MockK. Usar Spring Boot 4.1 + Kotlin 2.3: null safety do Spring via JSpecify (sem platform types), módulo `spring-boot-kotlinx-serialization-json`, `BeanRegistrarDsl` e propagação de contexto em coroutines (novo 2026-12-11).
 4. Migração: converter um serviço Java, misturando as duas linguagens.
 
 ## Go (8–10 semanas)
