@@ -4,6 +4,17 @@
 > Decisão: **aplicado** (mudança pequena feita direto, marcada "(novo AAAA-MM-DD)" na trilha) · **proposto** (mudança estrutural: espera o Yan) · **observar** · **descartado**.
 > Mais recente no topo.
 
+## 2026-12-12 · lembrete da manhã
+
+Buscas: versão e formato da AWS Solutions Architect – Associate (3A); Terraform e certificação Terraform Associate (3A).
+
+| Sinal | Fonte | Impacto | Decisão |
+| --- | --- | --- | --- |
+| Página oficial da SAA (atualizada em 08/12/2026): 130 min, 65 questões (múltipla escolha ou múltipla resposta), US$ 150; única mudança anunciada é a retirada da prova em italiano após 31/12/2026 | [AWS Certification](https://aws.amazon.com/certification/certified-solutions-architect-associate/) | 3A: plano do bloco A segue igual; nada muda para a prova em português | observar |
+| HashiCorp Terraform Associate: prova online de 1 h, múltipla escolha, US$ 70,50, validade de 2 anos; há tutorial de preparação da versão 004 | [HashiCorp](https://developer.hashicorp.com/certifications/terraform-associate), [tutorial 004](https://developer.hashicorp.com/terraform/tutorials/certification-004) | 3A etapa 3: certificação barata que fecha a lacuna de Terraform (CI&T, Visa) | aplicado (opcional na etapa 3) |
+
+Próxima sessão: Go 1.26 e vagas Go no Brasil (3B); lacunas das vagas de 11/12 (Azure/AKS da Lyncas, DB2/Cucumber da Spread); system design para entrevista (EX).
+
 ## 2026-12-11 · check-in da noite
 
 Buscas: Kotlin 2.3 e Spring Boot 4 com Kotlin (3B); versão atual do pgvector (3C/2B).

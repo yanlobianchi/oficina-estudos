@@ -10,6 +10,7 @@ Caminho de arquitetura e desenvolvimento, não de operação. Códigos de prova 
 1. **Solutions Architect – Associate (≈ 3 meses):** VPC e rede, IAM, EC2/ASG, ELB, S3, RDS/Aurora, DynamoDB, SQS/SNS/EventBridge, Lambda, ECS/EKS, CloudWatch, Well-Architected.
 2. **Pontes com o que ele já usa:** MSK (Kafka), DMS e CDC, EKS (Kubernetes), OpenSearch (Elasticsearch), ElastiCache (Redis).
 3. **IaC:** Terraform (padrão de mercado) e AWS CDK em Java/Kotlin.
+    - (novo 2026-12-12) Opcional: HashiCorp Terraform Associate (versão 004; 1 h, US$ 70,50, válida 2 anos) depois do CP-3A-06. Ver [radar](../mercado/radar.md).
 4. **IA na AWS:** Bedrock (modelos, Knowledge Bases, Agents); SageMaker em nível de conceito. Certificação de IA generativa da AWS: avaliar depois da Associate.
     - (novo 2026-12-10) Bedrock AgentCore (conexões com ferramentas externas, custo por agente), IAM para agentes e Claude Managed Agents no Bedrock, lançados no re:Invent 2026. Ver [radar](../mercado/radar.md).
     - (novo 2026-12-10) Agent Toolkit for AWS: skills e guardrails para o agente de código trabalhar na AWS; testar com o Claude Code no projeto `aws-cdc-lab`.

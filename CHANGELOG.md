@@ -2,6 +2,10 @@
 
 > Como o guia e a skill evoluíram. Mais recente no topo. Tipos: `trilha`, `prioridade`, `skill`, `estrutura`, `mercado`.
 
+## 2026-12-12
+
+- `mercado` radar da manhã: SAA sem mudança de versão (observar); Terraform Associate 004 entra como opcional na etapa 3 da 3A.
+
 ## 2026-12-11
 
 - `mercado` radar do check-in: 3B passa a mirar Spring Boot 4.1 + Kotlin 2.3 (null safety JSpecify, kotlinx-serialization, coroutines); pgvector segue em 0.8.x (observar).

@@ -1,6 +1,6 @@
 # Progresso
 
-> Gerado por `scripts/progresso.py` em 2026-12-11. Não editar à mão.
+> Gerado por `scripts/progresso.py` em 2026-12-12. Não editar à mão.
 
 ## Por trilha
 
