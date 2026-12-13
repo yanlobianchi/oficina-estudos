@@ -4,6 +4,17 @@
 > Decisão: **aplicado** (mudança pequena feita direto, marcada "(novo AAAA-MM-DD)" na trilha) · **proposto** (mudança estrutural: espera o Yan) · **observar** · **descartado**.
 > Mais recente no topo.
 
+## 2026-12-13 · lembrete da manhã
+
+Buscas: certificação de entrada em Azure (3A, lacuna Azure/AKS da Lyncas e CWI); mudanças nas certificações MongoDB (3C).
+
+| Sinal | Fonte | Impacto | Decisão |
+| --- | --- | --- | --- |
+| AZ-204 (Azure Developer Associate) aposentada em 31/07/2026, já não pode ser feita. Substituta citada: AI-200 "Developing AI Cloud Solutions on Azure" (Azure AI Cloud Developer Associate), com RAG, busca vetorial (Cosmos DB, pgvector), Container Apps/KEDA e AKS; em beta e com Python no guia (fonte não oficial) | [Microsoft Learn](https://learn.microsoft.com/en-us/credentials/retired-certification-exams), [dev.to, 23/06/2026](https://dev.to/lovelacecoding/bye-az-204-hello-ai-200-what-you-need-to-know-about-the-new-azure-developer-certification-2lo) | 3A: a certificação de entrada em Azure citada na trilha não existe mais; Azure segue no bloco E | aplicado (marcado "revisar" na trilha) |
+| MongoDB alinhou as trilhas de certificação a Skill Badges (Associate Data Modeler, Database Administrator, Atlas Administrator); concluir a trilha dá 50% de desconto na prova | [MongoDB blog, 18/08/2026](https://www.mongodb.com/company/blog/news/introducing-a-more-connected-flexible-path-to-certifications) | 3C (bloco D): fazer a trilha completa antes de pagar a prova opcional; formato da Associate Developer não confirmado (página não renderizou) | observar |
+
+Próxima sessão: microfrontends (CWI) e DB2/Cucumber (Spread); DynamoDB (3C).
+
 ## 2026-12-12 · check-in da noite
 
 Buscas: Go 1.26 (3B); mudanças no formato de entrevista de system design em 2026 (EX).

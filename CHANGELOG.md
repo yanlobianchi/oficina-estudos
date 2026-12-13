@@ -4,6 +4,7 @@
 
 ## 2026-12-12
 
+- `mercado` 2026-12-13: AZ-204 aposentada (31/07/2026), marcada para revisão em 3A; MongoDB com desconto de 50% via trilha de Skill Badges (observar).
 - `mercado` radar do check-in: Go 1.26 como versão de referência na 3B; EX passa a cobrar custo, operação e IA em cada system design.
 - `mercado` radar da manhã: SAA sem mudança de versão (observar); Terraform Associate 004 entra como opcional na etapa 3 da 3A.
 

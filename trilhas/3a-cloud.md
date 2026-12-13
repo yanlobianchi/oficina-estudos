@@ -29,7 +29,7 @@ Plano já registrado no `carreira`: SAA-C03 primeiro (ou Developer – Associate
 | NoSQL | DynamoDB | Firestore, Bigtable | Cosmos DB |
 | IA generativa | Bedrock | Vertex AI | Azure OpenAI / AI Foundry |
 
-GCP para empresas de dados e IA; Azure para bancos, governo e grandes corporações (Montreal pediu Azure DevOps). Uma certificação de entrada em cada: Associate Cloud Engineer (GCP), AZ-204 (Azure).
+GCP para empresas de dados e IA; Azure para bancos, governo e grandes corporações (Montreal pediu Azure DevOps). Uma certificação de entrada em cada: Associate Cloud Engineer (GCP), AZ-204 (Azure) (revisar 2026-12-13: AZ-204 aposentada em 31/07/2026; a substituta citada é a AI-200 "Developing AI Cloud Solutions on Azure", focada em IA, RAG, vetores e AKS, em beta e com Python no guia segundo fonte não oficial; confirmar no Microsoft Learn quando chegar a vez de Azure. Ver [radar](../mercado/radar.md)).
 
 ## Recomendações
 
