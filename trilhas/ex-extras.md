@@ -7,6 +7,7 @@
 ## Entrevista e system design
 
 - Formato: requisitos → estimativas → API → dados → arquitetura → gargalos → trade-offs.
+- Em cada design, falar também de custo por requisição, operação (observabilidade, deploy, rollback, on-call) e onde entra IA (LLM, RAG, vector store) quando fizer sentido: são critérios cobrados em 2026 (novo 2026-12-12).
 - Fonte: *System Design Interview* vol. 1 e 2; ByteByteGo; simulações com o Claude (ele responde, o Claude avalia e sugere versão melhor). Os designs prontos viram assunto das aulas de inglês (formato "entrevista").
 
 ## Lacunas pontuais

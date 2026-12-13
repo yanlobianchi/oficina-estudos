@@ -4,6 +4,17 @@
 > Decisão: **aplicado** (mudança pequena feita direto, marcada "(novo AAAA-MM-DD)" na trilha) · **proposto** (mudança estrutural: espera o Yan) · **observar** · **descartado**.
 > Mais recente no topo.
 
+## 2026-12-12 · check-in da noite
+
+Buscas: Go 1.26 (3B); mudanças no formato de entrevista de system design em 2026 (EX).
+
+| Sinal | Fonte | Impacto | Decisão |
+| --- | --- | --- | --- |
+| Go 1.26 (fev/2026): `new()` aceita expressão, Green Tea GC ligado por padrão (10–40% menos overhead de GC), generics com restrição autorreferente, `go fix` reescrito com modernizers, cgo ~30% mais rápido, `errors.AsType` genérico | [go.dev](https://go.dev/doc/go1.26) | 3B (Go fica no bloco E): versão de referência quando começar | aplicado (versão de referência na trilha) |
+| Entrevistas de system design em 2026 cobram desenho com IA (LLM, RAG, vector store), custo por requisição e pensamento operacional (observabilidade, deploy, rollback); o roteiro de 7 passos continua, com mais profundidade. Fonte única e promocional | [DesignGurus, 04/05/2026](https://designgurus.substack.com/p/system-design-interviews-changed) | EX: acrescentar custo, operação e IA aos pontos de fala de cada design | aplicado |
+
+Próxima sessão: lacunas das vagas de 11–12/12 (Azure/AKS da Lyncas e CWI, microfrontends da CWI, DB2/Cucumber da Spread); MongoDB/DynamoDB (3C).
+
 ## 2026-12-12 · lembrete da manhã
 
 Buscas: versão e formato da AWS Solutions Architect – Associate (3A); Terraform e certificação Terraform Associate (3A).

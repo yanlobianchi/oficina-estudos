@@ -14,7 +14,7 @@ Kotlin primeiro: ponte mais curta a partir do Java e comum em back-end JVM no Br
 
 ## Go (8–10 semanas)
 
-1. *A Tour of Go*, *Effective Go*, *Learning Go* (Bodner, 2ª ed.): tipos, interfaces implícitas, erros como valores, generics.
+1. *A Tour of Go*, *Effective Go*, *Learning Go* (Bodner, 2ª ed.): tipos, interfaces implícitas, erros como valores, generics. Versão de referência: Go 1.26 (`new(expr)`, Green Tea GC padrão, `go fix` com modernizers, `errors.AsType`) (novo 2026-12-12).
 2. Concorrência: goroutines, channels, select, context, worker pool, fan-in/fan-out; *Concurrency in Go*.
 3. Serviços: net/http + chi, gRPC, pgx ou sqlc, table-driven tests, pprof.
 4. Plataforma: operador ou CLI para Kubernetes (client-go, Cobra).
